@@ -28,7 +28,7 @@ All core logic lives in `src/llm_tts/`. The scripts in `src/scripts/` are thin C
 ## Installation
 
 ```bash
-git clone <this-repo> && cd rejection-sampling-experiments
+git clone https://github.com/socialfoundations/roc-n-reroll.git && cd roc-n-reroll
 pip install .          # core dependencies
 pip install ".[dev]"   # adds matplotlib, seaborn (needed for plotting)
 ```

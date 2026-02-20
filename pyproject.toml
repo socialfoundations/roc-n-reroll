@@ -16,7 +16,6 @@ keywords = ["llm", "tts", "test-time-scaling", "rejection-sampling", "best-of-n"
 # PyPI classifiers, see https://pypi.org/classifiers/
 classifiers = [
     "Development Status :: 3 - Alpha",
-    "License :: OSI Approved :: MIT License",
     "Intended Audience :: Developers",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
