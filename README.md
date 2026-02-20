@@ -1,5 +1,8 @@
 # LLM Test-Time Scaling <!-- omit in toc -->
 
+[![Tests](https://github.com/socialfoundations/roc-n-reroll/actions/workflows/tests.yml/badge.svg)](https://github.com/socialfoundations/roc-n-reroll/actions/workflows/tests.yml)
+[![arXiv](https://img.shields.io/badge/arXiv-2507.12399-b31b1b.svg)](https://arxiv.org/abs/2507.12399)
+
 This is the code repository for the paper
 [**ROC-n-reroll: How verifier imperfection affects test-time scaling**](https://arxiv.org/abs/2507.12399)
 (ICLR 2026).
