@@ -1,0 +1,130 @@
+{
+    "[0.949999988079071, inf, alpha=0.2]": {
+        "tts_accuracy_interval": [
+            0.8508740487522309,
+            0.8641805129866718
+        ],
+        "tts_compute_interval": [
+            6.06262402124256,
+            6.288900411522697
+        ],
+        "tts_accuracy_mean": 0.8574857711791992,
+        "tts_compute_mean": 6.1705169677734375,
+        "verifier_accuracy_interval": [
+            0.3835,
+            0.4023
+        ],
+        "verifier_accuracy_mean": 0.3921,
+        "verifier_precision_interval": [
+            0.8374770016433302,
+            0.8702924255465717
+        ],
+        "verifier_precision_mean": 0.8541793776693105,
+        "verifier_tpr_interval": [
+            0.18472828794267734,
+            0.2027195653972607
+        ],
+        "verifier_tpr_mean": 0.19337016574585636,
+        "verifier_fpr_interval": [
+            0.07617180676980127,
+            0.0969260842032573
+        ],
+        "verifier_fpr_mean": 0.08659420289855073
+    },
+    "[0.949999988079071, inf, alpha=0.8]": {
+        "tts_accuracy_interval": [
+            0.8558855652809143,
+            0.8691869378089905
+        ],
+        "tts_compute_interval": [
+            1.5144421040854767,
+            1.5495181049153555
+        ],
+        "tts_accuracy_mean": 0.8623862266540527,
+        "tts_compute_mean": 1.5315531492233276,
+        "verifier_accuracy_interval": [
+            0.7264,
+            0.7437
+        ],
+        "verifier_accuracy_mean": 0.7344,
+        "verifier_precision_interval": [
+            0.8479974747997275,
+            0.8647493263892889
+        ],
+        "verifier_precision_mean": 0.8560111835973905,
+        "verifier_tpr_interval": [
+            0.7510310371073897,
+            0.770772440106848
+        ],
+        "verifier_tpr_mean": 0.7611878453038674,
+        "verifier_fpr_interval": [
+            0.3181047598734532,
+            0.3516430587765149
+        ],
+        "verifier_fpr_mean": 0.3358695652173913
+    },
+    "[0.949999988079071, inf, alpha=0.4]": {
+        "tts_accuracy_interval": [
+            0.8544529197658025,
+            0.8683868646621704
+        ],
+        "tts_compute_interval": [
+            3.0406603854527186,
+            3.1330224364010717
+        ],
+        "tts_accuracy_mean": 0.8615861535072327,
+        "tts_compute_mean": 3.0839083194732666,
+        "verifier_accuracy_interval": [
+            0.4914,
+            0.5094873121752972
+        ],
+        "verifier_accuracy_mean": 0.5006,
+        "verifier_precision_interval": [
+            0.8407681451681167,
+            0.8649259438147364
+        ],
+        "verifier_precision_mean": 0.8529226901319925,
+        "verifier_tpr_interval": [
+            0.3646150190080408,
+            0.38594446397984505
+        ],
+        "verifier_tpr_mean": 0.3748618784530387,
+        "verifier_fpr_interval": [
+            0.15528968753173766,
+            0.18388770577816566
+        ],
+        "verifier_fpr_mean": 0.16956521739130434
+    },
+    "[0.949999988079071, inf, alpha=0.6000000000000001]": {
+        "tts_accuracy_interval": [
+            0.8615861535072327,
+            0.8747352066220837
+        ],
+        "tts_compute_interval": [
+            2.030380409384432,
+            2.089130910161662
+        ],
+        "tts_accuracy_mean": 0.8684868216514587,
+        "tts_compute_mean": 2.059406042098999,
+        "verifier_accuracy_interval": [
+            0.6042662691492353,
+            0.6233
+        ],
+        "verifier_accuracy_mean": 0.614,
+        "verifier_precision_interval": [
+            0.841575039704663,
+            0.8614401321954428
+        ],
+        "verifier_precision_mean": 0.8517901748542881,
+        "verifier_tpr_interval": [
+            0.5546066689686974,
+            0.5763896188318345
+        ],
+        "verifier_tpr_mean": 0.5651933701657459,
+        "verifier_fpr_interval": [
+            0.24268560123989316,
+            0.2741120745741248
+        ],
+        "verifier_fpr_mean": 0.2579710144927536
+    }
+}

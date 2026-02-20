@@ -1,0 +1,130 @@
+{
+    "[0.949999988079071, inf, alpha=0.8]": {
+        "tts_accuracy_interval": [
+            0.9683377688594103,
+            0.974697470664978
+        ],
+        "tts_compute_interval": [
+            1.30790337616995,
+            1.3339210600116365
+        ],
+        "tts_accuracy_mean": 0.9716971516609192,
+        "tts_compute_mean": 1.3203320503234863,
+        "verifier_accuracy_interval": [
+            0.7742895255368046,
+            0.7904635283997725
+        ],
+        "verifier_accuracy_mean": 0.7819,
+        "verifier_precision_interval": [
+            0.969142440517993,
+            0.9765137325457994
+        ],
+        "verifier_precision_mean": 0.9729620661824052,
+        "verifier_tpr_interval": [
+            0.7769277388627177,
+            0.7933883566572717
+        ],
+        "verifier_tpr_mean": 0.7850862911103875,
+        "verifier_fpr_interval": [
+            0.2233277986170761,
+            0.2854151629913581
+        ],
+        "verifier_fpr_mean": 0.2554002541296061
+    },
+    "[0.949999988079071, inf, alpha=0.2]": {
+        "tts_accuracy_interval": [
+            0.9688968658447266,
+            0.975397527217865
+        ],
+        "tts_compute_interval": [
+            5.254707808788865,
+            5.4430859228091615
+        ],
+        "tts_accuracy_mean": 0.9720972180366516,
+        "tts_compute_mean": 5.348334789276123,
+        "verifier_accuracy_interval": [
+            0.2473,
+            0.2642669491768909
+        ],
+        "verifier_accuracy_mean": 0.2553,
+        "verifier_precision_interval": [
+            0.9618341883863648,
+            0.9774791003875087
+        ],
+        "verifier_precision_mean": 0.9701810436634718,
+        "verifier_tpr_interval": [
+            0.19029417026697762,
+            0.2058253368165098
+        ],
+        "verifier_tpr_mean": 0.1977640290893303,
+        "verifier_fpr_interval": [
+            0.054717619322306885,
+            0.09017422687149065
+        ],
+        "verifier_fpr_mean": 0.07115628970775095
+    },
+    "[0.949999988079071, inf, alpha=0.4]": {
+        "tts_accuracy_interval": [
+            0.9673967361450195,
+            0.9737973809242249
+        ],
+        "tts_compute_interval": [
+            2.6308580149323326,
+            2.7136714458465576
+        ],
+        "tts_accuracy_mean": 0.970797061920166,
+        "tts_compute_mean": 2.668566942214966,
+        "verifier_accuracy_interval": [
+            0.42003399052731305,
+            0.4395
+        ],
+        "verifier_accuracy_mean": 0.4297,
+        "verifier_precision_interval": [
+            0.9694742918197796,
+            0.9795766929126322
+        ],
+        "verifier_precision_mean": 0.9750947482403898,
+        "verifier_tpr_interval": [
+            0.3816403113353565,
+            0.40125929296908286
+        ],
+        "verifier_tpr_mean": 0.3909692825355476,
+        "verifier_fpr_interval": [
+            0.09618386323165218,
+            0.14021149119115137
+        ],
+        "verifier_fpr_mean": 0.11689961880559085
+    },
+    "[0.949999988079071, inf, alpha=0.6000000000000001]": {
+        "tts_accuracy_interval": [
+            0.9693969488143921,
+            0.9759720936146793
+        ],
+        "tts_compute_interval": [
+            1.7518360416869023,
+            1.800805539362812
+        ],
+        "tts_accuracy_mean": 0.9725972414016724,
+        "tts_compute_mean": 1.775977611541748,
+        "verifier_accuracy_interval": [
+            0.594569381429616,
+            0.6138555480596772
+        ],
+        "verifier_accuracy_mean": 0.6042,
+        "verifier_precision_interval": [
+            0.9692552267136977,
+            0.977720092524445
+        ],
+        "verifier_precision_mean": 0.9736794663782224,
+        "verifier_tpr_interval": [
+            0.5759445496577439,
+            0.5958646661986466
+        ],
+        "verifier_tpr_mean": 0.5862368392488875,
+        "verifier_fpr_interval": [
+            0.1578809458137512,
+            0.21314770291716148
+        ],
+        "verifier_fpr_mean": 0.1855146124523507
+    }
+}

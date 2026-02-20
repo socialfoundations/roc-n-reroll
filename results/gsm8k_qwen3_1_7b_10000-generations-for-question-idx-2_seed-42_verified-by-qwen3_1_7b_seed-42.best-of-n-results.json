@@ -1,0 +1,146 @@
+{
+    "30": {
+        "tts_accuracy_interval": [
+            0.573257327079773,
+            0.5933330276226023
+        ],
+        "tts_compute_interval": [
+            NaN,
+            NaN
+        ],
+        "tts_accuracy_mean": 0.5829582810401917,
+        "tts_compute_mean": 30.0
+    },
+    "3": {
+        "tts_accuracy_interval": [
+            0.5653565526008606,
+            0.5853600926548029
+        ],
+        "tts_compute_interval": [
+            NaN,
+            NaN
+        ],
+        "tts_accuracy_mean": 0.5749574899673462,
+        "tts_compute_mean": 3.0
+    },
+    "10": {
+        "tts_accuracy_interval": [
+            0.573257327079773,
+            0.5933330276226023
+        ],
+        "tts_compute_interval": [
+            NaN,
+            NaN
+        ],
+        "tts_accuracy_mean": 0.5829582810401917,
+        "tts_compute_mean": 10.0
+    },
+    "2": {
+        "tts_accuracy_interval": [
+            0.5428543090820312,
+            0.5630873305568465
+        ],
+        "tts_compute_interval": [
+            NaN,
+            NaN
+        ],
+        "tts_accuracy_mean": 0.5528553128242493,
+        "tts_compute_mean": 2.0
+    },
+    "5": {
+        "tts_accuracy_interval": [
+            0.5726966391445839,
+            0.5928161356605464
+        ],
+        "tts_compute_interval": [
+            NaN,
+            NaN
+        ],
+        "tts_accuracy_mean": 0.5823582410812378,
+        "tts_compute_mean": 5.0
+    },
+    "1": {
+        "tts_accuracy_interval": [
+            0.44739408531093,
+            0.4671159719916182
+        ],
+        "tts_compute_interval": [
+            NaN,
+            NaN
+        ],
+        "tts_accuracy_mean": 0.4568456709384918,
+        "tts_compute_mean": 1.0
+    },
+    "50": {
+        "tts_accuracy_interval": [
+            0.573257327079773,
+            0.5933330276226023
+        ],
+        "tts_compute_interval": [
+            NaN,
+            NaN
+        ],
+        "tts_accuracy_mean": 0.5829582810401917,
+        "tts_compute_mean": 50.0
+    },
+    "20": {
+        "tts_accuracy_interval": [
+            0.573257327079773,
+            0.5933330276226023
+        ],
+        "tts_compute_interval": [
+            NaN,
+            NaN
+        ],
+        "tts_accuracy_mean": 0.5829582810401917,
+        "tts_compute_mean": 20.0
+    },
+    "4": {
+        "tts_accuracy_interval": [
+            0.5710570812225342,
+            0.5910987803040889
+        ],
+        "tts_compute_interval": [
+            NaN,
+            NaN
+        ],
+        "tts_accuracy_mean": 0.5806580781936646,
+        "tts_compute_mean": 4.0
+    },
+    "15": {
+        "tts_accuracy_interval": [
+            0.573257327079773,
+            0.5933330276226023
+        ],
+        "tts_compute_interval": [
+            NaN,
+            NaN
+        ],
+        "tts_accuracy_mean": 0.5829582810401917,
+        "tts_compute_mean": 15.0
+    },
+    "100": {
+        "tts_accuracy_interval": [
+            0.573257327079773,
+            0.5933330276226023
+        ],
+        "tts_compute_interval": [
+            NaN,
+            NaN
+        ],
+        "tts_accuracy_mean": 0.5829582810401917,
+        "tts_compute_mean": 100.0
+    },
+    "200": {
+        "tts_accuracy_interval": [
+            0.573257327079773,
+            0.5933330276226023
+        ],
+        "tts_compute_interval": [
+            NaN,
+            NaN
+        ],
+        "tts_accuracy_mean": 0.5829582810401917,
+        "tts_compute_mean": 200.0
+    }
+}

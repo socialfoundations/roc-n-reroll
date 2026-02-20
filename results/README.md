@@ -1,0 +1,1 @@
+This folder contains example results generated using the scripts at `src/scripts` and the helper notebook at `notebooks/paper-plots.ipynb`.
