@@ -52,8 +52,7 @@ optional-dependencies.tests = {file = "requirements/tests.txt"}
 optional-dependencies.dev = {file = "requirements/dev.txt"}
 
 [project.urls]
-# homepage = "https://github.com/AndreFCruz/llm-tts"  # TODO
-homepage = "https://github.com/AndreFCruz/rejection-sampling-experiments"
+homepage = "https://github.com/socialfoundations/roc-n-reroll"
 
 # flake8
 [tool.flake8]

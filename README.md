@@ -1,4 +1,4 @@
-# Test-Time Scaling Experiments for Language Models <!-- omit in toc -->
+# LLM Test-Time Scaling <!-- omit in toc -->
 
 This is the code repository for the paper
 [**ROC-n-reroll: How verifier imperfection affects test-time scaling**](https://arxiv.org/abs/2507.12399)
