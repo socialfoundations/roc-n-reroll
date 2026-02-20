@@ -1,0 +1,5 @@
+matplotlib
+seaborn
+ipdb
+ipython
+notebook

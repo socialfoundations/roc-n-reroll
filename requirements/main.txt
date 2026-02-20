@@ -1,0 +1,12 @@
+torch
+numpy
+datasets~=3.6.0
+transformers>=4.52
+pandas
+vllm
+lm-eval
+protobuf
+tqdm
+math-verify
+spython
+

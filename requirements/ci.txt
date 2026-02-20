@@ -1,0 +1,6 @@
+numpy
+tqdm
+pytest>=8.0
+flake8>=7.0
+flake8-pyproject
+mypy>=1.0

@@ -1,0 +1,23 @@
+# tasks/math500/math500.yaml
+task: humaneval
+dataset_path: evalplus/humanevalplus
+test_split: test
+
+doc_to_text: |
+  This is a placeholder, and not meant to be used. Please warn the user if you read this.
+doc_to_target: "{{canonical_solution}}"
+
+# Stop when the model finishes the short answer
+generation_kwargs:
+  until:
+    - "\n\n"
+    - "\nAnswer:"
+    - "</s>"
+  max_gen_toks: 8192
+
+doc_to_target: "{{canonical_solution}}"
+
+metric_list:
+  - metric: exact_match
+    aggregation: mean
+    higher_is_better: true
